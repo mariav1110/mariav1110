@@ -20,10 +20,8 @@ Também: SQL, IBM Watson Assistant, Node-RED, Tailwind CSS.
 
 ## 📌 Projetos em destaque
 
-- 💰 **[Conta Certa](https://conta-certa-front-mu.vercel.app/)**: plataforma de controle financeiro e plano para sair das dívidas, para famílias de baixa renda (Global Solution FIAP 2026). Minha parte: banco de dados Oracle e IA. [Vídeo de IA](https://youtu.be/NYwcaLCKypM) · [Pitch](https://youtu.be/2-q2eUJaChs)
+- 💰 **[Conta Certa](https://conta-certa-front-mu.vercel.app/)**: plataforma de controle financeiro e plano para sair das dívidas, para famílias de baixa renda (Global Solution FIAP 2026).
 - 🛰️ **[Dados Orbitais](https://mariav1110.github.io/NOME-DO-REPOSITORIO/)**: monitoramento climático e de carbono com dados de satélites.
-- 🤖 **[OrbitalWatch](COLE_O_LINK)**: chatbot de monitoramento ambiental com Telegram, IBM Watson e Node-RED.
-- 🚗 **[Brilho Total](COLE_O_LINK)**: site de lava-rápido feito com React, TypeScript e Tailwind.
 
 ## 📚 Estudando agora
 
